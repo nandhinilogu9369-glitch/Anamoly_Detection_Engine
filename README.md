@@ -8,7 +8,7 @@ The primary focus of this project is reasoning about **model behavior, system de
 
 ---
 
-## 🏗 Architecture
+##  Architecture
 
 The system follows a modular pipeline architecture. Logs are ingested in batch or streaming mode, transformed using sliding-window feature engineering, analyzed using multiple unsupervised models, and combined through ensemble scoring and thresholding. An explainability layer provides interpretable insights for detected anomalies.
 
